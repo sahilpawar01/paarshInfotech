@@ -1,0 +1,84 @@
+.friends-page {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.friends-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.friend-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.friend-card-avatar {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.friend-card-avatar img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.friend-card-info {
+  flex: 1;
+}
+
+.friend-card-info h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.status {
+  font-size: 0.8rem;
+  color: #65676b;
+}
+
+.status.online {
+  color: #31a24c;
+}
+
+.friend-card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.msg-btn {
+  padding: 0.45rem 1rem;
+  background: #1877f2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.unfriend-btn {
+  padding: 0.45rem 1rem;
+  background: #e4e6eb;
+  color: #1c1e21;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.online-dot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  background: #31a24c;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}

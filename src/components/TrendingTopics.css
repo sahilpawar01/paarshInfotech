@@ -1,0 +1,50 @@
+.trending-topics h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.trending-topics ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.trending-topics li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #f0f2f5;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-radius: 8px;
+}
+
+.trending-topics li:last-child {
+  border-bottom: none;
+}
+
+.trending-topics li:hover {
+  background: #f0f2f5;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.rank {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1877f2;
+  min-width: 20px;
+}
+
+.trending-topics strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #1877f2;
+}
+
+.post-count {
+  font-size: 0.75rem;
+  color: #65676b;
+}
